@@ -1,0 +1,25 @@
+{
+  "locations": {
+    "user_location": {
+      "address": "上海",
+      "city": "上海"
+    },
+    "friend_location": {
+      "address": "",
+      "city": ""
+    }
+  },
+  "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 169,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 126
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 6
+  }
+}

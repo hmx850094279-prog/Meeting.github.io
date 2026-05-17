@@ -1,0 +1,10 @@
+{
+  "text": "推荐在静安区碰面，距静安寺和人民广场都仅约2.9公里，很方便！",
+  "audio_url": "http://dashscope-result-bj.oss-cn-beijing.aliyuncs.com/prod/qwen3-tts/20260517/1527580846070052/94abcf27-c601-9b1a-8b19-43df5c4bd2ae.wav?Expires=1779092818&OSSAccessKeyId=LTAI5tGzqbGcEmE58b221XQy&Signature=EZ6bfOIzrOEMww27TjJXcVzOLDs%3D",
+  "audio_file": "output_20260517_162651_8a199101.mp3",
+  "task_status": "SUCCEEDED",
+  "usage": {
+    "characters": 59
+  },
+  "request_id": "94abcf27-c601-9b1a-8b19-43df5c4bd2ae"
+}

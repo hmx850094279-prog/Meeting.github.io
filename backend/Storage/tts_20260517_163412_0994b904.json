@@ -1,0 +1,10 @@
+{
+  "text": "推荐在西湖区碰面，它位于西湖与城西银泰之间，相距约4.9公里，方便又居中！",
+  "audio_url": "http://dashscope-result-bj.oss-cn-beijing.aliyuncs.com/prod/qwen3-tts/20260517/1527580846070052/6a729537-73f2-931d-833a-36b70a87bf53.wav?Expires=1779093260&OSSAccessKeyId=LTAI5tGzqbGcEmE58b221XQy&Signature=1%2Fqv8Cat3NyFoWHMVrgwH0I1qmY%3D",
+  "audio_file": "output_20260517_163412_0994b904.mp3",
+  "task_status": "SUCCEEDED",
+  "usage": {
+    "characters": 70
+  },
+  "request_id": "6a729537-73f2-931d-833a-36b70a87bf53"
+}

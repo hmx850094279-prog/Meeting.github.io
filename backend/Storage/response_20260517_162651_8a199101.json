@@ -1,0 +1,50 @@
+{
+  "generated_text": "推荐在静安区碰面，距静安寺和人民广场都仅约2.9公里，很方便！",
+  "mcp_result": {
+    "location1": {
+      "address": "静安寺",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.44532,
+        "lat": 31.223505
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "人民广场",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.46027649999999,
+        "lat": 31.2261615
+      },
+      "address": "上海市静安区",
+      "province": "上海市",
+      "city": "",
+      "district": "静安区"
+    },
+    "distance": {
+      "distance": 2908,
+      "duration": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 90,
+    "completion_tokens": 92,
+    "total_tokens": 182,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 90
+  }
+}

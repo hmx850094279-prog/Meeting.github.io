@@ -1,0 +1,127 @@
+{
+  "request_id": "20260517_151640_35e9d18d",
+  "mcp_url_host": "https://mcp.amap.com/mcp",
+  "started_at": "2026-05-17T07:16:42.964308+00:00",
+  "steps": [
+    {
+      "step": "initialize",
+      "success": true,
+      "timestamp": "2026-05-17T07:16:43.316773+00:00"
+    },
+    {
+      "step": "list_tools",
+      "success": true,
+      "tools": [
+        "maps_direction_bicycling",
+        "maps_direction_driving",
+        "maps_direction_transit_integrated",
+        "maps_direction_walking",
+        "maps_distance",
+        "maps_geo",
+        "maps_regeocode",
+        "maps_ip_location",
+        "maps_schema_personal_map",
+        "maps_around_search",
+        "maps_search_detail",
+        "maps_text_search",
+        "maps_schema_navi",
+        "maps_schema_take_taxi",
+        "maps_weather"
+      ],
+      "timestamp": "2026-05-17T07:16:43.958595+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "上海东方明珠",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "timestamp": "2026-05-17T07:16:44.307785+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "上海浦西",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "timestamp": "2026-05-17T07:16:44.607318+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_distance",
+      "arguments": {
+        "origins": "121.473667,31.230525",
+        "destination": "121.473667,31.230525",
+        "type": 0
+      },
+      "success": true,
+      "result_preview": {
+        "distance": 0,
+        "duration": 0
+      },
+      "timestamp": "2026-05-17T07:16:44.928244+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_regeocode",
+      "arguments": {
+        "location": "121.473667,31.230525"
+      },
+      "success": true,
+      "result_preview": {
+        "formatted_address": "上海市黄浦区",
+        "province": "上海市",
+        "city": "",
+        "district": "黄浦区"
+      },
+      "timestamp": "2026-05-17T07:16:45.235610+00:00"
+    }
+  ],
+  "normalized_result": {
+    "location1": {
+      "address": "上海东方明珠",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "上海浦西",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "address": "上海市黄浦区",
+      "province": "上海市",
+      "city": "",
+      "district": "黄浦区"
+    },
+    "distance": {
+      "distance": 0,
+      "duration": 0
+    }
+  },
+  "finished_at": "2026-05-17T07:16:45.235724+00:00"
+}

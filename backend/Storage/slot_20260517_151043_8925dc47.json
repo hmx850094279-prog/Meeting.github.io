@@ -1,0 +1,25 @@
+{
+  "locations": {
+    "user_location": {
+      "address": "东方明珠",
+      "city": "上海"
+    },
+    "friend_location": {
+      "address": "浦西",
+      "city": "上海"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 152,
+    "completion_tokens": 132,
+    "total_tokens": 284,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 83
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 24
+  }
+}

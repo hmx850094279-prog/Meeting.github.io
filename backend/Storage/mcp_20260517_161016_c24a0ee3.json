@@ -1,0 +1,127 @@
+{
+  "request_id": "20260517_161016_c24a0ee3",
+  "mcp_url_host": "https://mcp.amap.com/mcp",
+  "started_at": "2026-05-17T08:10:19.593844+00:00",
+  "steps": [
+    {
+      "step": "initialize",
+      "success": true,
+      "timestamp": "2026-05-17T08:10:19.942428+00:00"
+    },
+    {
+      "step": "list_tools",
+      "success": true,
+      "tools": [
+        "maps_direction_bicycling",
+        "maps_direction_driving",
+        "maps_direction_transit_integrated",
+        "maps_direction_walking",
+        "maps_distance",
+        "maps_geo",
+        "maps_regeocode",
+        "maps_ip_location",
+        "maps_schema_personal_map",
+        "maps_around_search",
+        "maps_search_detail",
+        "maps_text_search",
+        "maps_schema_navi",
+        "maps_schema_take_taxi",
+        "maps_weather"
+      ],
+      "timestamp": "2026-05-17T08:10:20.605764+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "东方明珠广播电视塔",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.499718,
+        "lat": 31.239703
+      },
+      "timestamp": "2026-05-17T08:10:20.910758+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "人民广场",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "timestamp": "2026-05-17T08:10:21.255863+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_distance",
+      "arguments": {
+        "origins": "121.499718,31.239703",
+        "destination": "121.475233,31.228818",
+        "type": 0
+      },
+      "success": true,
+      "result_preview": {
+        "distance": 2626,
+        "duration": 0
+      },
+      "timestamp": "2026-05-17T08:10:21.538122+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_regeocode",
+      "arguments": {
+        "location": "121.4874755,31.234260499999998"
+      },
+      "success": true,
+      "result_preview": {
+        "formatted_address": "上海市黄浦区",
+        "province": "上海市",
+        "city": "",
+        "district": "黄浦区"
+      },
+      "timestamp": "2026-05-17T08:10:21.816565+00:00"
+    }
+  ],
+  "normalized_result": {
+    "location1": {
+      "address": "东方明珠广播电视塔",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.499718,
+        "lat": 31.239703
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "人民广场",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.4874755,
+        "lat": 31.234260499999998
+      },
+      "address": "上海市黄浦区",
+      "province": "上海市",
+      "city": "",
+      "district": "黄浦区"
+    },
+    "distance": {
+      "distance": 2626,
+      "duration": 0
+    }
+  },
+  "finished_at": "2026-05-17T08:10:21.816673+00:00"
+}

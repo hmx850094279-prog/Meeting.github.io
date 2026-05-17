@@ -1,0 +1,23 @@
+{
+  "text": "测试测试测试。",
+  "annotations": [
+    {
+      "emotion": "neutral",
+      "language": "zh",
+      "type": "audio_info"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 11,
+    "completion_tokens_details": {
+      "text_tokens": 11
+    },
+    "prompt_tokens": 46,
+    "prompt_tokens_details": {
+      "audio_tokens": 43,
+      "text_tokens": 3
+    },
+    "seconds": 1,
+    "total_tokens": 57
+  }
+}

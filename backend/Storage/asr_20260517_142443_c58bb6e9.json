@@ -1,0 +1,23 @@
+{
+  "text": "我在北京天安门，我朋友在北京西单。",
+  "annotations": [
+    {
+      "emotion": "neutral",
+      "language": "zh",
+      "type": "audio_info"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 19,
+    "completion_tokens_details": {
+      "text_tokens": 19
+    },
+    "prompt_tokens": 97,
+    "prompt_tokens_details": {
+      "audio_tokens": 94,
+      "text_tokens": 3
+    },
+    "seconds": 3,
+    "total_tokens": 116
+  }
+}

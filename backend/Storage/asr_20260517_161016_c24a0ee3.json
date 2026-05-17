@@ -1,0 +1,23 @@
+{
+  "text": "我在上海的东方明珠，我朋友在上海人民广场，帮我推荐一个位置，相遇的位置。",
+  "annotations": [
+    {
+      "emotion": "neutral",
+      "language": "zh",
+      "type": "audio_info"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 27,
+    "completion_tokens_details": {
+      "text_tokens": 27
+    },
+    "prompt_tokens": 154,
+    "prompt_tokens_details": {
+      "audio_tokens": 151,
+      "text_tokens": 3
+    },
+    "seconds": 6,
+    "total_tokens": 181
+  }
+}

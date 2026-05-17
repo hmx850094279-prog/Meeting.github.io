@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# 环境变量
+.env
+
+# 存储的音频文件
+Storage/*.webm
+Storage/*.mp3
+Storage/*.wav
+Storage/*.pcm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

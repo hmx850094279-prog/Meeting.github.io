@@ -1,0 +1,23 @@
+{
+  "text": "我在上海的静安寺，我朋友在上海的人民广场，请帮我们推荐个相遇的地点。",
+  "annotations": [
+    {
+      "emotion": "neutral",
+      "language": "zh",
+      "type": "audio_info"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 29,
+    "completion_tokens_details": {
+      "text_tokens": 29
+    },
+    "prompt_tokens": 295,
+    "prompt_tokens_details": {
+      "audio_tokens": 292,
+      "text_tokens": 3
+    },
+    "seconds": 11,
+    "total_tokens": 324
+  }
+}

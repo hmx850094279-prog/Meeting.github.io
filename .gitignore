@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+backend/Lancy/
+
+# 构建产物
+frontend/dist/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+npm-debug.log*
+
+# 系统文件
+.DS_Store
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# Python 虚拟环境
+venv/
+*.egg-info/

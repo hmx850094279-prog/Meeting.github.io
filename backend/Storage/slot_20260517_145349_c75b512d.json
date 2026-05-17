@@ -1,0 +1,25 @@
+{
+  "locations": {
+    "user_location": {
+      "address": "天安门",
+      "city": "北京"
+    },
+    "friend_location": {
+      "address": "西单",
+      "city": "北京"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 141,
+    "completion_tokens": 84,
+    "total_tokens": 225,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 35
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 141
+  }
+}

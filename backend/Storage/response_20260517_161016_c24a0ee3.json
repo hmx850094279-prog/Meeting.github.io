@@ -1,0 +1,50 @@
+{
+  "generated_text": "推荐在上海市黄浦区碰头，距东方明珠和人民广场都仅2.6公里，位置居中又方便！",
+  "mcp_result": {
+    "location1": {
+      "address": "东方明珠广播电视塔",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.499718,
+        "lat": 31.239703
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "人民广场",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.4874755,
+        "lat": 31.234260499999998
+      },
+      "address": "上海市黄浦区",
+      "province": "上海市",
+      "city": "",
+      "district": "黄浦区"
+    },
+    "distance": {
+      "distance": 2626,
+      "duration": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 92,
+    "completion_tokens": 86,
+    "total_tokens": 178,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 58
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 92
+  }
+}

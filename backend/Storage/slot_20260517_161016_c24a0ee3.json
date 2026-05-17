@@ -1,0 +1,25 @@
+{
+  "locations": {
+    "user_location": {
+      "address": "东方明珠广播电视塔",
+      "city": "上海"
+    },
+    "friend_location": {
+      "address": "人民广场",
+      "city": "上海"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 150,
+    "completion_tokens": 105,
+    "total_tokens": 255,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 54
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 22
+  }
+}

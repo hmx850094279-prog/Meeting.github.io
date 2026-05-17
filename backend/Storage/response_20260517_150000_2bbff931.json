@@ -1,0 +1,50 @@
+{
+  "generated_text": "推荐在西城区见面，距天安门和西单都约1公里，方便又折中！",
+  "mcp_result": {
+    "location1": {
+      "address": "北京天安门",
+      "city": "北京",
+      "coordinates": {
+        "lng": 116.397463,
+        "lat": 39.909187
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "北京西单",
+      "city": "北京",
+      "coordinates": {
+        "lng": 116.373439,
+        "lat": 39.910918
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 116.385451,
+        "lat": 39.910052500000006
+      },
+      "address": "北京市西城区",
+      "province": "北京市",
+      "city": "",
+      "district": "西城区"
+    },
+    "distance": {
+      "distance": 2060,
+      "duration": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 91,
+    "completion_tokens": 126,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 104
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 91
+  }
+}

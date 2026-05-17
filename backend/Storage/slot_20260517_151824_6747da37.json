@@ -1,0 +1,25 @@
+{
+  "locations": {
+    "user_location": {
+      "address": "静安寺",
+      "city": "上海"
+    },
+    "friend_location": {
+      "address": "人民广场",
+      "city": "上海"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 151,
+    "completion_tokens": 83,
+    "total_tokens": 234,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 23
+  }
+}

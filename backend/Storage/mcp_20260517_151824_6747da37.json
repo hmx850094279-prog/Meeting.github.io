@@ -1,0 +1,127 @@
+{
+  "request_id": "20260517_151824_6747da37",
+  "mcp_url_host": "https://mcp.amap.com/mcp",
+  "started_at": "2026-05-17T07:18:26.958745+00:00",
+  "steps": [
+    {
+      "step": "initialize",
+      "success": true,
+      "timestamp": "2026-05-17T07:18:27.445221+00:00"
+    },
+    {
+      "step": "list_tools",
+      "success": true,
+      "tools": [
+        "maps_direction_bicycling",
+        "maps_direction_driving",
+        "maps_direction_transit_integrated",
+        "maps_direction_walking",
+        "maps_distance",
+        "maps_geo",
+        "maps_regeocode",
+        "maps_ip_location",
+        "maps_schema_personal_map",
+        "maps_around_search",
+        "maps_search_detail",
+        "maps_text_search",
+        "maps_schema_navi",
+        "maps_schema_take_taxi",
+        "maps_weather"
+      ],
+      "timestamp": "2026-05-17T07:18:28.117448+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "静安寺",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.44532,
+        "lat": 31.223505
+      },
+      "timestamp": "2026-05-17T07:18:28.445315+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "人民广场",
+        "city": "上海"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "timestamp": "2026-05-17T07:18:28.762725+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_distance",
+      "arguments": {
+        "origins": "121.44532,31.223505",
+        "destination": "121.475233,31.228818",
+        "type": 0
+      },
+      "success": true,
+      "result_preview": {
+        "distance": 2908,
+        "duration": 0
+      },
+      "timestamp": "2026-05-17T07:18:29.101130+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_regeocode",
+      "arguments": {
+        "location": "121.46027649999999,31.2261615"
+      },
+      "success": true,
+      "result_preview": {
+        "formatted_address": "上海市静安区",
+        "province": "上海市",
+        "city": "",
+        "district": "静安区"
+      },
+      "timestamp": "2026-05-17T07:18:29.424073+00:00"
+    }
+  ],
+  "normalized_result": {
+    "location1": {
+      "address": "静安寺",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.44532,
+        "lat": 31.223505
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "人民广场",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.475233,
+        "lat": 31.228818
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.46027649999999,
+        "lat": 31.2261615
+      },
+      "address": "上海市静安区",
+      "province": "上海市",
+      "city": "",
+      "district": "静安区"
+    },
+    "distance": {
+      "distance": 2908,
+      "duration": 0
+    }
+  },
+  "finished_at": "2026-05-17T07:18:29.424198+00:00"
+}

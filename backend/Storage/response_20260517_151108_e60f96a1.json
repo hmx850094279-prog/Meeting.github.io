@@ -1,0 +1,50 @@
+{
+  "generated_text": "推荐在上海市黄浦区碰面，东方明珠和浦西之间距离仅0米，非常方便！",
+  "mcp_result": {
+    "location1": {
+      "address": "上海东方明珠",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "上海浦西",
+      "city": "上海",
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 121.473667,
+        "lat": 31.230525
+      },
+      "address": "上海市黄浦区",
+      "province": "上海市",
+      "city": "",
+      "district": "黄浦区"
+    },
+    "distance": {
+      "distance": 0,
+      "duration": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 91,
+    "completion_tokens": 119,
+    "total_tokens": 210,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 91
+  }
+}

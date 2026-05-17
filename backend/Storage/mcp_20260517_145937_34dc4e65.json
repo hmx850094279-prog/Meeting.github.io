@@ -1,0 +1,127 @@
+{
+  "request_id": "20260517_145937_34dc4e65",
+  "mcp_url_host": "https://mcp.amap.com/mcp",
+  "started_at": "2026-05-17T06:59:39.919650+00:00",
+  "steps": [
+    {
+      "step": "initialize",
+      "success": true,
+      "timestamp": "2026-05-17T06:59:40.399242+00:00"
+    },
+    {
+      "step": "list_tools",
+      "success": true,
+      "tools": [
+        "maps_direction_bicycling",
+        "maps_direction_driving",
+        "maps_direction_transit_integrated",
+        "maps_direction_walking",
+        "maps_distance",
+        "maps_geo",
+        "maps_regeocode",
+        "maps_ip_location",
+        "maps_schema_personal_map",
+        "maps_around_search",
+        "maps_search_detail",
+        "maps_text_search",
+        "maps_schema_navi",
+        "maps_schema_take_taxi",
+        "maps_weather"
+      ],
+      "timestamp": "2026-05-17T06:59:41.052681+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "北京天安门",
+        "city": "北京"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 116.397463,
+        "lat": 39.909187
+      },
+      "timestamp": "2026-05-17T06:59:41.371267+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_geo",
+      "arguments": {
+        "address": "北京西单",
+        "city": "北京"
+      },
+      "success": true,
+      "result_preview": {
+        "lng": 116.373439,
+        "lat": 39.910918
+      },
+      "timestamp": "2026-05-17T06:59:41.703276+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_distance",
+      "arguments": {
+        "origins": "116.397463,39.909187",
+        "destination": "116.373439,39.910918",
+        "type": 0
+      },
+      "success": true,
+      "result_preview": {
+        "distance": 2060,
+        "duration": 0
+      },
+      "timestamp": "2026-05-17T06:59:42.015432+00:00"
+    },
+    {
+      "step": "call_tool",
+      "tool": "maps_regeocode",
+      "arguments": {
+        "location": "116.385451,39.910052500000006"
+      },
+      "success": true,
+      "result_preview": {
+        "formatted_address": "北京市西城区",
+        "province": "北京市",
+        "city": "",
+        "district": "西城区"
+      },
+      "timestamp": "2026-05-17T06:59:42.408649+00:00"
+    }
+  ],
+  "normalized_result": {
+    "location1": {
+      "address": "北京天安门",
+      "city": "北京",
+      "coordinates": {
+        "lng": 116.397463,
+        "lat": 39.909187
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "北京西单",
+      "city": "北京",
+      "coordinates": {
+        "lng": 116.373439,
+        "lat": 39.910918
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 116.385451,
+        "lat": 39.910052500000006
+      },
+      "address": "北京市西城区",
+      "province": "北京市",
+      "city": "",
+      "district": "西城区"
+    },
+    "distance": {
+      "distance": 2060,
+      "duration": 0
+    }
+  },
+  "finished_at": "2026-05-17T06:59:42.408711+00:00"
+}

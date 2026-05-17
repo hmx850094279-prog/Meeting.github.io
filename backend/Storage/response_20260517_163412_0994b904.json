@@ -1,0 +1,50 @@
+{
+  "generated_text": "推荐在西湖区碰面，它位于西湖与城西银泰之间，相距约4.9公里，方便又居中！",
+  "mcp_result": {
+    "location1": {
+      "address": "西湖风景区",
+      "city": "杭州",
+      "coordinates": {
+        "lng": 120.130396,
+        "lat": 30.259242
+      },
+      "formatted_address": ""
+    },
+    "location2": {
+      "address": "城西银泰城",
+      "city": "杭州",
+      "coordinates": {
+        "lng": 120.107652,
+        "lat": 30.298911
+      },
+      "formatted_address": ""
+    },
+    "meeting_point": {
+      "coordinates": {
+        "lng": 120.119024,
+        "lat": 30.279076500000002
+      },
+      "address": "浙江省杭州市西湖区",
+      "province": "浙江省",
+      "city": "杭州市",
+      "district": "西湖区"
+    },
+    "distance": {
+      "distance": 4927,
+      "duration": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 93,
+    "completion_tokens": 114,
+    "total_tokens": 207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 85
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 93
+  }
+}

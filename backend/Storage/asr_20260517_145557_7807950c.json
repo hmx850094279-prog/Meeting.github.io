@@ -1,0 +1,23 @@
+{
+  "text": "我在北京天安门，我朋友在北京西单，请推荐一个相遇地点。",
+  "annotations": [
+    {
+      "emotion": "neutral",
+      "language": "zh",
+      "type": "audio_info"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 24,
+    "completion_tokens_details": {
+      "text_tokens": 24
+    },
+    "prompt_tokens": 211,
+    "prompt_tokens_details": {
+      "audio_tokens": 208,
+      "text_tokens": 3
+    },
+    "seconds": 8,
+    "total_tokens": 235
+  }
+}
